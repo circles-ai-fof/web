@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Circles AI — Venture studio evidence-gated para LatAm</title>
+<meta name="description" content="El venture studio que no construye hasta que el mercado pagó por probarlo. Evidence-gated · Compliance-native LatAm · Auditable & safe.">
+<meta property="og:title" content="Circles AI">
+<meta property="og:description" content="Venture studio evidence-gated para LatAm.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://circles-ai.ai">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%2300D4FF' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23F59E0B' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  :root{
+    --bg:#0B0F1A;--card:#141B2E;--card2:#1A2438;--border:#27344F;
+    --cyan:#00D4FF;--green:#00E5A0;--amber:#FFB800;--gold:#F59E0B;
+    --purple:#A78BFA;--red:#FF4D6D;
+    --text:#E2E8F0;--bright:#F8FAFC;--muted:#8A97AD;
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:'Segoe UI','Inter','Manrope',system-ui,-apple-system,sans-serif;
+    line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:var(--cyan);text-decoration:none;transition:opacity .2s;}
+  a:hover{opacity:.8;}
+
+  .container{max-width:1200px;margin:0 auto;padding:0 24px;}
+
+  /* ── NAV ─────────────────────────────────────────── */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,15,26,.85);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1200px;margin:0 auto;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--bright);font-size:18px;letter-spacing:-.01em;}
+  .logo-mark{width:28px;height:28px;}
+  .nav-links{display:flex;gap:32px;font-size:14px;}
+  .nav-links a{color:var(--muted);}
+  .nav-links a:hover{color:var(--bright);opacity:1;}
+  @media(max-width:720px){.nav-links{display:none;}}
+
+  /* ── HERO ────────────────────────────────────────── */
+  .hero{
+    position:relative;padding:120px 0 100px;overflow:hidden;
+  }
+  .hero::before{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(circle at 80% 30%,rgba(0,212,255,.12),transparent 50%),
+               radial-gradient(circle at 20% 70%,rgba(245,158,11,.08),transparent 50%);
+    pointer-events:none;
+  }
+  .eyebrow{
+    display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--cyan);
+    padding:6px 14px;border:1px solid var(--cyan);border-radius:999px;
+    margin-bottom:24px;
+  }
+  h1{
+    font-size:clamp(36px,5.5vw,64px);font-weight:800;line-height:1.1;
+    color:var(--bright);letter-spacing:-.025em;max-width:900px;margin-bottom:20px;
+  }
+  h1 .accent{color:var(--gold);}
+  .hero p.sub{
+    font-size:clamp(16px,2vw,20px);color:var(--muted);max-width:680px;
+    margin-bottom:36px;
+  }
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:14px 24px;border-radius:10px;font-weight:600;font-size:15px;
+    transition:all .2s;cursor:pointer;border:none;
+  }
+  .btn-primary{background:var(--cyan);color:#001824;}
+  .btn-primary:hover{background:#33dfff;opacity:1;}
+  .btn-secondary{background:transparent;color:var(--bright);border:1px solid var(--border);}
+  .btn-secondary:hover{border-color:var(--cyan);opacity:1;}
+
+  /* ── SECTIONS ────────────────────────────────────── */
+  section{padding:90px 0;border-top:1px solid var(--border);}
+  .section-eyebrow{
+    font-size:11px;font-weight:700;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--cyan);margin-bottom:16px;
+  }
+  h2{
+    font-size:clamp(28px,4vw,44px);font-weight:700;line-height:1.15;
+    color:var(--bright);letter-spacing:-.02em;max-width:800px;margin-bottom:24px;
+  }
+  .lead{font-size:17px;color:var(--text);max-width:720px;margin-bottom:32px;}
+
+  /* ── 3 PILARES ───────────────────────────────────── */
+  .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+  .pillar{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:32px;transition:transform .25s,border-color .25s;
+  }
+  .pillar:hover{transform:translateY(-3px);}
+  .pillar.c1:hover{border-color:var(--cyan);}
+  .pillar.c2:hover{border-color:var(--green);}
+  .pillar.c3:hover{border-color:var(--gold);}
+  .pillar .num{font-size:36px;font-weight:800;line-height:1;margin-bottom:14px;}
+  .pillar.c1 .num{color:var(--cyan);}
+  .pillar.c2 .num{color:var(--green);}
+  .pillar.c3 .num{color:var(--gold);}
+  .pillar h3{font-size:20px;color:var(--bright);margin-bottom:10px;font-weight:700;}
+  .pillar p{font-size:14px;color:var(--text);}
+
+  /* ── PIPELINE ────────────────────────────────────── */
+  .pipeline{
+    display:flex;align-items:center;gap:8px;overflow-x:auto;
+    padding:20px 0;margin-top:20px;
+  }
+  .node{
+    flex-shrink:0;padding:14px 18px;border-radius:10px;
+    background:var(--card);border:1px solid var(--border);
+    font-size:13px;color:var(--text);white-space:nowrap;
+  }
+  .node.gate{
+    background:rgba(255,184,0,.08);border-color:var(--amber);color:var(--amber);
+    font-weight:700;padding:18px 22px;
+  }
+  .node.launch{border-color:var(--green);color:var(--green);font-weight:600;}
+  .arrow{color:var(--muted);flex-shrink:0;}
+  .gate-stat{
+    margin-top:24px;padding:18px;border-radius:10px;background:var(--card);
+    border-left:3px solid var(--amber);font-size:15px;color:var(--text);
+  }
+  .gate-stat strong{color:var(--amber);}
+
+  /* ── PRODUCTOS ───────────────────────────────────── */
+  .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;}
+  .product{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;padding:32px;
+  }
+  .tag{
+    display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--green);
+    border:1px solid var(--green);padding:4px 10px;border-radius:6px;margin-bottom:16px;
+  }
+  .tag.queue{color:var(--amber);border-color:var(--amber);}
+  .product h3{font-size:24px;color:var(--bright);margin-bottom:6px;font-weight:700;}
+  .product .stype{font-size:14px;color:var(--cyan);margin-bottom:14px;font-weight:500;}
+  .product p{font-size:14px;color:var(--text);}
+
+  /* ── STATS ───────────────────────────────────────── */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:32px;}
+  .stat{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:32px;text-align:center;
+  }
+  .stat .big{font-size:48px;font-weight:800;line-height:1;margin-bottom:8px;}
+  .stat.gold .big{color:var(--gold);}
+  .stat.green .big{color:var(--green);}
+  .stat .label{font-size:13px;color:var(--muted);}
+
+  /* ── EQUIPO ──────────────────────────────────────── */
+  .founders{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+  .founder{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:28px;display:flex;align-items:center;gap:18px;
+  }
+  .avatar{
+    width:60px;height:60px;border-radius:50%;flex-shrink:0;
+    background:linear-gradient(135deg,var(--card2),var(--bg));
+    border:1px solid var(--border);display:flex;align-items:center;justify-content:center;
+    color:var(--gold);font-weight:700;font-size:20px;
+  }
+  .founder h4{color:var(--bright);font-size:17px;margin-bottom:4px;}
+  .founder .role{font-size:13px;color:var(--cyan);margin-bottom:6px;}
+  .founder p{font-size:13px;color:var(--muted);}
+
+  /* ── CONTACTO ────────────────────────────────────── */
+  .contact-card{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:40px;text-align:center;
+  }
+  .contact-card p{margin-bottom:24px;color:var(--text);font-size:16px;}
+  .email-big{
+    display:inline-block;font-size:clamp(20px,3vw,28px);font-weight:700;
+    color:var(--cyan);margin-bottom:20px;letter-spacing:-.01em;
+  }
+
+  /* ── FOOTER ──────────────────────────────────────── */
+  footer{
+    border-top:1px solid var(--border);padding:40px 0 30px;
+    font-size:13px;color:var(--muted);
+  }
+  .footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;}
+  .footer-links{display:flex;gap:20px;}
+  .footer-links a{color:var(--muted);}
+
+  /* ── ANIMACIONES SUTILES ─────────────────────────── */
+  @keyframes pulse-glow{
+    0%,100%{opacity:.5;}
+    50%{opacity:1;}
+  }
+  .pulse{animation:pulse-glow 2.4s ease-in-out infinite;}
+
+  @media(max-width:600px){
+    section{padding:64px 0;}
+    .hero{padding:80px 0 64px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <svg class="logo-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="28" fill="none" stroke="#00D4FF" stroke-width="3"/>
+        <circle cx="32" cy="32" r="14" fill="none" stroke="#F59E0B" stroke-width="3"/>
+      </svg>
+      Circles AI
+    </a>
+    <div class="nav-links">
+      <a href="#metodo">Método</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow pulse">Venture Studio · LatAm · 2026</span>
+    <h1>El venture studio que no construye hasta que el mercado <span class="accent">pagó por probarlo</span>.</h1>
+    <p class="sub">Evidence-gated · Compliance-native LatAm · Auditable &amp; safe.<br>Diseñamos, validamos y construimos SaaS AI-native para Latinoamérica.</p>
+    <div class="cta-row">
+      <a href="#metodo" class="btn btn-primary">Conoce nuestro método →</a>
+      <a href="#contacto" class="btn btn-secondary">Hablar con nosotros</a>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ PROBLEMA ═══ -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">El problema</div>
+    <h2>Cada año, miles de ideas de software se construyen antes de saber si alguien las quería.</h2>
+    <p class="lead">El 42% de las startups muere por falta de mercado real, no por falta de ejecución. Circles AI invierte ese orden: ninguna idea escribe código hasta que el mercado pagó por probar la demanda.</p>
+  </div>
+</section>
+
+<!-- ═══ 3 PILARES ═══ -->
+<section id="metodo">
+  <div class="container">
+    <div class="section-eyebrow">Nuestro método</div>
+    <h2>Tres disciplinas que ningún competidor ejecuta.</h2>
+    <div class="pillars">
+      <div class="pillar c1">
+        <div class="num">01</div>
+        <h3>Evidence-Gated</h3>
+        <p>Antes de escribir código, el mercado debe pagar por probar la demanda. Una landing, ads acotados, intención medida. De cada 10 ideas, solo 1 sobrevive el gate.</p>
+      </div>
+      <div class="pillar c2">
+        <div class="num">02</div>
+        <h3>Compliance-Native LatAm</h3>
+        <p>La regulación de Latinoamérica codificada como foso estructural. CONDUSEF, LFPDPPP, CFDI 4.0, SBS y SFC no son features añadidas — son parte del diseño.</p>
+      </div>
+      <div class="pillar c3">
+        <div class="num">03</div>
+        <h3>Auditable &amp; Safe</h3>
+        <p>Gates en cada fase. Log inmutable. Evolución verificada por eval-suite. Vendible a banca y sectores regulados desde el día uno.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PIPELINE ═══ -->
+<section id="pipeline">
+  <div class="container">
+    <div class="section-eyebrow">Cómo funciona</div>
+    <h2>Del problema a producto vivo en seis fases.</h2>
+    <div class="pipeline">
+      <div class="node">Cazador</div>
+      <span class="arrow">→</span>
+      <div class="node">Maduración</div>
+      <span class="arrow">→</span>
+      <div class="node gate">★ Gate 1.5 ★</div>
+      <span class="arrow">→</span>
+      <div class="node">Diseño</div>
+      <span class="arrow">→</span>
+      <div class="node">Construcción ⇄ QA</div>
+      <span class="arrow">→</span>
+      <div class="node launch">Lanzamiento</div>
+    </div>
+    <div class="gate-stat">
+      <strong>Solo 1 de cada 10 ideas atraviesa el Gate de Micro-Validación.</strong> Esa mortalidad temprana es lo que protege el costo de desarrollo de las 9 que no debían existir.
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCTOS ═══ -->
+<section id="productos">
+  <div class="container">
+    <div class="section-eyebrow">Portafolio</div>
+    <h2>Productos en construcción.</h2>
+    <div class="products">
+      <div class="product">
+        <span class="tag">En lanzamiento · Q2 2026</span>
+        <h3>LeadRevive</h3>
+        <div class="stype">IA de voz para cobranza · México</div>
+        <p>Único stack en el mundo con CONDUSEF, LFPDPPP 2025 y CFDI 4.0 nativos. Modelo de ingreso: $12 USD por acuerdo cerrado, margen cercano al 93%.</p>
+      </div>
+      <div class="product">
+        <span class="tag queue">En el Gate 1.5</span>
+        <h3>Más productos en validación</h3>
+        <div class="stype">Cobranza · KYC · Verificación biométrica para LatAm</div>
+        <p>Ideas pasando hoy por el Gate de Micro-Validación. Las que sobrevivan entrarán al pipeline de construcción.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VENTANA / STATS ═══ -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Oportunidad</div>
+    <h2>12 a 18 meses de ventana competitiva en México.</h2>
+    <p class="lead">La regulación LatAm como foso no es replicable rápidamente. Un competidor extranjero necesita 6 a 12 meses solo para entender la capa de compliance mexicana. Esa es nuestra ventana.</p>
+    <div class="stats">
+      <div class="stat gold">
+        <div class="big">10 / 10</div>
+        <div class="label">Score de Arquitectura del meta-sistema</div>
+      </div>
+      <div class="stat green">
+        <div class="big">9.8 / 10</div>
+        <div class="label">Score de Sistema · el 0.2 final se gana operando</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EQUIPO ═══ -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Quiénes somos</div>
+    <h2>Founders.</h2>
+    <div class="founders">
+      <div class="founder">
+        <div class="avatar">CM</div>
+        <div>
+          <h4>Cristian Molina</h4>
+          <div class="role">CEO &amp; Tech</div>
+          <p>Background en data engineering, IA aplicada e infraestructura cloud. Operando entre Manta y Panamá.</p>
+        </div>
+      </div>
+      <div class="founder">
+        <div class="avatar" style="color:var(--cyan)">JF</div>
+        <div>
+          <h4>Juan Francisco</h4>
+          <div class="role">Co-founder</div>
+          <p>Bio en construcción — perfil completo próximamente.</p>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:24px;color:var(--muted);font-style:italic;font-size:14px;">Operando desde Panamá · construyendo para LatAm.</p>
+  </div>
+</section>
+
+<!-- ═══ CONTACTO ═══ -->
+<section id="contacto">
+  <div class="container">
+    <div class="section-eyebrow">Hablemos</div>
+    <h2>Conversemos si eres inversor, partner o talento.</h2>
+    <div class="contact-card">
+      <p>El método y el portafolio están abiertos a conversación con inversores estratégicos, partners enterprise y talento técnico senior.</p>
+      <a href="mailto:hola@circles-ai.ai" class="email-big">hola@circles-ai.ai</a>
+      <p style="font-size:14px;color:var(--muted);margin-bottom:0;">Respondemos en menos de 48 horas hábiles.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div style="color:var(--bright);font-weight:600;margin-bottom:4px;">Circles AI</div>
+        <div>FoFAI — Factory of Factories AI · S.A. en constitución, Panamá</div>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);text-align:center;">
+      © 2026 Circles AI. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
